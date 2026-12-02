@@ -1,0 +1,3 @@
+# CSV'ler satır sonu dönüşümü olmadan saklanır: generate_data.py çıktısı her sistemde
+# database/data ile bayt bayt aynı kalsın (diff -rq ile doğrulanabilir)
+*.csv -text

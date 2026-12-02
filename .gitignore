@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+backend/.venv/
+
+# Gizli ayarlar (database/setup.py üretir: veritabanı şifresi, SECRET_KEY)
+backend/.env
+
+# Raporlar depoya girmez; Word'ün açık dosya kilitleri
+*.docx
+~$*

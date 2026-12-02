@@ -1,0 +1,41 @@
+genre_id,name,parent_genre_id
+1,Rock,\N
+2,Pop,\N
+3,Hip Hop,\N
+4,Electronic,\N
+5,Jazz,\N
+6,Classical,\N
+7,Metal,\N
+8,Folk,\N
+9,R&B,\N
+10,Reggae,\N
+11,Indie Rock,1
+12,Hard Rock,1
+13,Punk,1
+14,Alternative,1
+15,Synth Pop,2
+16,Dance Pop,2
+17,K-Pop,2
+18,Trap,3
+19,Boom Bap,3
+20,Lo-Fi Hip Hop,3
+21,House,4
+22,Techno,4
+23,Ambient,4
+24,Drum and Bass,4
+25,Bebop,5
+26,Smooth Jazz,5
+27,Jazz Fusion,5
+28,Baroque,6
+29,Romantic,6
+30,Minimalism,6
+31,Thrash Metal,7
+32,Black Metal,7
+33,Doom Metal,7
+34,Bluegrass,8
+35,Singer-Songwriter,8
+36,Neo Soul,9
+37,Contemporary R&B,9
+38,Funk,9
+39,Dub,10
+40,Ska,10
